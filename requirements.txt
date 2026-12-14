@@ -1,4 +1,4 @@
 apscheduler==3.11.3
 icalendar==7.3.2
-recurring-ical-events==3.8.2
+recurring-ical-events==3.10.3
 requests==2.34.2
